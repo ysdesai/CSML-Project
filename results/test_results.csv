@@ -1,0 +1,17 @@
+feature_set,model,accuracy,precision,recall,f1
+tfidf,LogisticRegression,0.9612,0.9461,0.9688,0.9573
+tfidf,LinearSVM,0.9585,0.949,0.9592,0.9541
+tfidf,RandomForest,0.9515,0.9515,0.94,0.9457
+tfidf,HistGBM,0.9472,0.9532,0.9281,0.9405
+metrics,LogisticRegression,0.7275,0.6794,0.7446,0.7105
+metrics,LinearSVM,0.7329,0.6829,0.7566,0.7179
+metrics,RandomForest,0.867,0.8898,0.8034,0.8444
+metrics,HistGBM,0.8541,0.8577,0.8094,0.8328
+ast,LogisticRegression,0.7442,0.6581,0.8957,0.7588
+ast,LinearSVM,0.7846,0.7039,0.8981,0.7893
+ast,RandomForest,0.8912,0.9191,0.8309,0.8728
+ast,HistGBM,0.8837,0.8834,0.8537,0.8683
+combined,LogisticRegression,0.9618,0.9462,0.97,0.958
+combined,LinearSVM,0.9596,0.9502,0.9604,0.9553
+combined,RandomForest,0.9521,0.9571,0.9353,0.946
+combined,HistGBM,0.9553,0.9563,0.9436,0.9499

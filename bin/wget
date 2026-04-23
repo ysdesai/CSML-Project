@@ -1,0 +1,19 @@
+#!/bin/bash
+# curl-based wget shim for Defects4J init.sh
+# Handles: wget --version, wget -nv -N <url>
+if [[ "$*" == *"--version"* ]]; then
+    echo "GNU Wget 1.21.0 (shim using curl)"
+    exit 0
+fi
+URL=""
+for arg in "$@"; do
+    case "$arg" in
+        -nv|-N|-q|--quiet) ;;
+        http*|https*|ftp*) URL="$arg" ;;
+    esac
+done
+if [ -z "$URL" ]; then
+    echo "wget shim: no URL in args: $*" >&2
+    exit 1
+fi
+exec curl -L -O --silent --show-error "$URL"

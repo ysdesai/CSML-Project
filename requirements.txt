@@ -1,0 +1,10 @@
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+javalang
+radon
+requests
+tqdm
+jupyter
